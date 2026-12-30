@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="224" fill="#314859"/>
+  <path fill="#FCD4D6" stroke="#FCD4D6" stroke-width="28" stroke-linejoin="round"
+        transform="translate(200 877) scale(1 -1)"
+        d="M190 35Q190 12 179 1T145-10T111 1T100 35V695Q100 718 111 729T145 740T179 729T190 695V313L415 539Q426 550 437.5 555T462 560Q476 560 486 554T500.5 538.5T503 518T491 497L341 344L518 46Q525 35 525 24.5T520.5 6.5T508-5.5T491-10Q474-10 458-6.5T430 18L277 278L190 190Z"/>
+</svg>

@@ -32,7 +32,7 @@ blood pkg fetch
 blood --frozen run
 mkdir -p target/deploy
 vercel link --cwd target/deploy --scope kiahjh-projects --project personal-website --yes
-cp -R dist/index.html dist/robots.txt dist/assets dist/fonts target/deploy/
+cp -R dist/index.html dist/robots.txt dist/assets dist/fonts dist/kiah.svg dist/favicon.ico target/deploy/
 vercel deploy --cwd target/deploy --prod
 ```
 
