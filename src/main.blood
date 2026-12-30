@@ -14,7 +14,7 @@ pub fn main() fails { std.sys.IoError } {
         let site = web_build.Site.new("dist")
         site.public_dir = "public"
         let css = site.add_asset("site.css", "src/site.css")?
-        let head = web.Head { title: "Home", styles: css, icon: "/kiah.svg" }
+        let head = web.Head { title: "kiahjh", styles: css, icon: "/kiah.svg?v=2" }
         let html = web.page(head) { v =>
             v.main_el { v =>
                 v.h1 { v => v.text("kiah") }
