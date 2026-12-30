@@ -1,0 +1,70 @@
+@font-face {
+  font-family: "Maple Mono";
+  src: url("/fonts/MapleMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+html {
+  background: #314859;
+  color: #FCD4D6;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  place-items: center;
+}
+
+main {
+  grid-row: 2;
+  padding: 0 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font: 400 3rem "Maple Mono", monospace;
+}
+
+main p {
+  margin: 16px auto 0;
+  max-width: 46ch;
+  font: 400 1rem/1.65 "Maple Mono", monospace;
+  text-wrap: balance;
+  opacity: .8;
+}
+
+main p a {
+  color: inherit;
+  text-underline-offset: .18em;
+}
+
+footer {
+  grid-row: 3;
+  align-self: end;
+  display: flex;
+  gap: 6px;
+  padding-bottom: max(24px, env(safe-area-inset-bottom));
+}
+
+footer a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: inherit;
+}
+
+footer a:hover,
+footer a:focus-visible {
+  opacity: .8;
+}
+
+footer svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
